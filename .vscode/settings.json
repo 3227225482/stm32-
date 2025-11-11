@@ -1,0 +1,17 @@
+{
+    "files.associations": {
+        "led.h": "c",
+        "misc.h": "c",
+        "stm32f10x.h": "c",
+        "oled.h": "c",
+        "algorithm": "c",
+        "delay.h": "c",
+        "sys.h": "c",
+        "mpu6050.h": "c",
+        "pwm.h": "c",
+        "mpuiic.h": "c",
+        "motor.h": "c"
+    },
+    "C_Cpp.errorSquiggles": "disabled",
+    "git.ignoreLimitWarning": true
+}
